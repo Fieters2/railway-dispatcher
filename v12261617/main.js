@@ -17,7 +17,7 @@ async function hole(url, meld) {
 
 try {
   let pa = 0, da = 0; const lad = () => zeig('Spiel wird geladen', 0.05 + 0.6 * pa + 0.15 * da);
-  let daten = hole('./daten.bin', a => { da = a; lad(); }); daten.catch(() => { });
+  let daten = hole(new URL('./daten.bin', import.meta.url).href, a => { da = a; lad(); }); daten.catch(() => { });
   const rt = await dotnet.withApplicationCulture('de-DE').withEnvironmentVariable('MONO_INTERPRETER_OPTIONS', '-precise')      // ohne das stürzt die Speicherbereinigung von .NET 10 ab
     .withModuleConfig({ canvas, onDownloadResourceProgress: (l, t) => { pa = t ? l / t : 0; lad(); } }).create();
   // Das Spiel zeichnet oft nur die Karte neu (Regel HY-4), der Rest muss vom vorigen Bild stehen bleiben
