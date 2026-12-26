@@ -18,7 +18,8 @@ export function start(x, canvas) {
   const messen = () => {
     const hoch = grob.matches && innerHeight > innerWidth; drehen.style.display = hoch ? 'flex' : 'none'; if (hoch) return;
     const r = canvas.getBoundingClientRect(), wunsch = +new URLSearchParams(location.search).get('dpr') || HOECHSTENS, dpr = Math.min(devicePixelRatio || 1, wunsch), w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
-    if (w < 50 || h < 50 || w === w0 && h === h0) return; w0 = w; h0 = h; x.Groesse(w, h, dpr);
+    if (w < 50 || h < 50 || w === w0 && h === h0) return; if (!w0) x.Groesse(w - 1, h, dpr);   // hat die Leinwand schon diese Größe, übergeht raylib den ersten Aufruf
+    w0 = w; h0 = h; x.Groesse(w, h, dpr);
   };
   const bald = () => { clearTimeout(warte); warte = setTimeout(messen, 60); setTimeout(messen, 400); setTimeout(messen, 1000); };
   addEventListener('resize', bald); addEventListener('orientationchange', bald); window.visualViewport?.addEventListener('resize', bald); grob.addEventListener?.('change', bald); messen();

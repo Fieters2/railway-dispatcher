@@ -20,6 +20,8 @@ try {
   let daten = hole('./daten.bin', a => { da = a; lad(); }); daten.catch(() => { });
   const rt = await dotnet.withApplicationCulture('de-DE').withEnvironmentVariable('MONO_INTERPRETER_OPTIONS', '-precise')      // ohne das stürzt die Speicherbereinigung von .NET 10 ab
     .withModuleConfig({ canvas, onDownloadResourceProgress: (l, t) => { pa = t ? l / t : 0; lad(); } }).create();
+  // Das Spiel zeichnet oft nur die Karte neu (Regel HY-4), der Rest muss vom vorigen Bild stehen bleiben
+  const holen = canvas.getContext.bind(canvas); canvas.getContext = (art, wahl) => holen(art, { ...wahl, preserveDrawingBuffer: true });
   merk('programm'); rt.Module.canvas = canvas;
   rt.setModuleImports('main.js', { dateiWaehlen: () => stand.waehlen() });
   const x = (await rt.getAssemblyExports(rt.getConfig().mainAssemblyName)).BrowserStart; let zip = await daten; daten = null; merk('daten');
