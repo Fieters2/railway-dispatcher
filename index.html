@@ -32,6 +32,6 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 function nochmal() { try { if (Date.now() - (sessionStorage.neustart || 0) < 120000) return; sessionStorage.neustart = Date.now(); } catch (e) { return; } setTimeout(function () { location.reload(); }, 1500); }
 function fehlt() { document.getElementById('text').textContent = 'Das Spiel konnte nicht geladen werden. Besteht eine Verbindung zum Internet?'; document.getElementById('neu').hidden = false; nochmal(); }
 </script>
-<script type="module" src="./v12272023/main.js" onerror="fehlt()"></script>
+<script type="module" src="./v12272049/main.js" onerror="fehlt()"></script>
 </body>
 </html>
