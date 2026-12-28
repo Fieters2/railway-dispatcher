@@ -1,0 +1,33 @@
+TÖNE IN RAILWAY DISPATCHER: HERKUNFT UND LIZENZEN
+Alle Aufnahmen wurden geschnitten, in Mono mit 32 kHz umgerechnet, in Lautstärke und Klangfarbe angepasst und
+als OGG Vorbis gespeichert; Schleifen (s_...) wurden nahtlos überblendet. Das Skript dazu: tools/klang/bau_klang.py.
+Lizenztexte: CC0 1.0 creativecommons.org/publicdomain/zero/1.0 · CC BY 3.0 creativecommons.org/licenses/by/3.0
+
+1. freesound.org, als Ausschnitte aus dem Datensatz ESC-50 (K. J. Piczak, github.com/karolpiczak/ESC-50; dort steht die Lizenz jedes Ausschnitts)
+s_gross_leer.ogg, s_gross_last.ogg   "big crane idle", Yuval, CC BY, freesound.org/s/209992 (großer Dieselmotor eines Krans)
+s_klein_leer.ogg                     "Diesel-drive.wav", fastson, CC0, freesound.org/s/243783
+s_klein_last.ogg                     "Bobcat idling 080320.wav", BoilingSand, CC BY, freesound.org/s/50661
+s_e_luefter.ogg                      "Vacuum Cleaner switch on, run, switch off 2.aif", DJ Burnham, CC0, freesound.org/s/141682
+s_e_motor.ogg                        "Washing Machine.wav", Walter_Odington, CC0, freesound.org/s/32373 (Elektromotor)
+s_rollen.ogg                         "Train passing by in the desert. Close recording. (California, USA)", felix.blume, CC0, freesound.org/s/136451
+s_rollen_ruhig.ogg                   "On a train, through the window, going from Slavutich to Chernobyl", felix.blume, CC0, freesound.org/s/188945
+s_bremse.ogg                         "Train coming to a stop (recorded between two cars)" und "Train moving slowly (recorded between two cars)", avakas, CC0, freesound.org/s/197118 und /s/197121
+k_stoss1.ogg bis k_stoss6.ogg        "Train moving slowly (recorded between two cars)", avakas, CC0, freesound.org/s/197121
+                                     (k_stoss1.ogg, k_stoss2.ogg, k_stoss3.ogg, k_stoss4.ogg, k_stoss5.ogg, k_stoss6.ogg)
+k_kuppeln.ogg, k_entkuppeln.ogg      "On a train in Argentina, between two wagons. Metal pieces are squeaking" und "... Door is knocking", felix.blume, CC0, freesound.org/s/165845 und /s/165933
+                                     gemischt mit OpenSFX Nr. 15 (siehe 2) und "Impact Sounds" von Kenney, kenney.nl, CC0
+s_regen.ogg                          "raininwoods.aiff", klangfabrik, CC0, freesound.org/s/157149
+s_wind.ogg                           "20080322.wind.strong.wav", dobroide, CC BY, freesound.org/s/51037
+s_wasser.ogg                         "the night Baltic001_14022014.wav" (Ostsee bei Nacht), miastodzwiekow, CC BY, freesound.org/s/219379
+
+2. OpenSFX 1.0.3 (github.com/OpenTTD/OpenSFX), einzelne Klänge mit eigener Lizenzangabe
+k_pfiff.ogg      Nr. 10: "Locomotive 1 Distant horn.wav", patchen, bearbeitet von Janis Lukss, CC BY 3.0, freesound.org/s/17851
+k_horn.ogg       Nr. 7: "msfinmarken_Bergen.aif" (Postschiff Finnmarken in Bergen), Leon Milo, bearbeitet von Wuzzy, CC BY 3.0, freesound.org/s/23452
+k_kran.ogg       Nr. 11: "L'ascenseur - Elevator", Aldor (gemeinfrei), bearbeitet von Janis Lukss, CC BY 3.0
+k_loesen.ogg     Nr. 13: "Steam", Janis Lukss, CC BY 3.0
+k_geld.ogg       Nr. 20: "Cash till", Janis Lukss, CC BY 3.0
+k_warnung.ogg    Nr. 14: "RRCrossing.wav" (Läutewerk am Bahnübergang), Mark_Ian, bearbeitet von Wuzzy, CC0, freesound.org/s/240639
+in k_kuppeln.ogg Nr. 15: "Dropping a large gun.wav", Leady, bearbeitet von Janis Lukss, CC BY 3.0, freesound.org/s/12735
+
+3. Kenney, "Interface Sounds" (kenney.nl), CC0: gestaltete Bedientöne, keine Naturaufnahmen
+k_klick.ogg, k_erfolg.ogg, k_aufstieg.ogg
